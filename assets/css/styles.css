@@ -1,0 +1,133 @@
+body 
+{
+    font-family: sans-serif;      /* نوع الخط */   
+    background-color: #eaeaea;  /* لون الخلفية */
+    color: #222;                /* لون الخط */ 
+}
+
+/* شريط التنقل */
+#main-navbar 
+{
+    /* لون شريط التنقل */
+    background-color: #045a2f; 
+}
+
+#main-navbar .nav-link {
+    color: #fff;         /*لون الازرار في الشريط (الرئيسية, الفعاليات,....)*/
+
+    margin-right: 10px;     /*ترك مسافة بين كل زر*/
+}
+
+#main-navbar .nav-link.active 
+{
+    font-weight: bold;        /*خط سميك*/
+    text-decoration: none;   /*ازالة الخط تحت الزر */
+}
+
+.navbar-brand
+{
+    color:#d9d9d9
+}
+
+.navbar-brand img
+{
+    border-radius: 30px;    /*لوغو دائري الشكل*/
+}
+/*------------------------------------------------*/
+
+/* الأزرار*/
+
+.btn-primary
+{
+    background-color: #045a2f;  /* لون الزر */
+    border: none;                 /* بلا اطار */
+}
+
+.btn-primary:hover /*لون الزر عند تمرير الماوس*/
+{
+    background-color: #06773c;    
+}
+
+/* شكل الزر */
+.btn 
+{
+    border-radius: 5px;
+}
+/*--------------------------------------------*/
+
+
+/* الكروت */
+.card 
+{
+    border-radius: 10px;
+
+    /*   اضافة تاثير حركي (ابداعي) */
+    transition: transform 0.3s, box-shadow 0.3s;   /*ترانسفورم و اضافة ظل*/
+}
+
+.card:hover 
+{
+    transform: translateY(-5px);       /* الاتجاه للاعلى (y) */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+/*-----------------------------------------------------*/
+
+
+/* الجزء السفلي (footer) */
+#main-footer 
+{
+    background-color: #d9d9d9;  /* لون الخلفية */
+    color: #333;                /* لون الخط */
+}
+
+#main-footer a   /*روابط التواصل */
+{
+    color: #333;          /* اللون  */
+    text-decoration: none;    /* ازالة الخط للرابط */
+    transition: color 0.3s;  /* تغيير اللون بالتدريج */
+}
+
+#main-footer a:hover 
+{
+    color: #3e7b06;  /* لون الرابط عند التمرير */
+}
+/*  ------------------------------------------------------ */
+
+
+
+/* الوصف في السلايدر */
+.carousel-caption h5          
+{
+    background-color: rgba(0,0,0,0.5);       /* خلفية شفافة */
+    display: inline-block;              /* العرض حسب المحتوى */
+    padding: 5px 10px;      /*الحواف الداخلية*/
+    border-radius: 5px;          
+}
+
+
+/* توضيع الصور في الكروت */
+.card img
+{
+    max-width: 100%;
+    height: auto;
+}
+
+/* ازرار التصنيف */
+.category-btn 
+{
+    background-color: #045a2f;
+    color: #fff;
+}
+
+.category-btn:hover 
+{
+    background-color: #06773c;       /* لون الزر عند التمرير */
+}
+
+img 
+{
+    border-radius: 10px;  /* ضمان كل الصور بنفس الشكل.. */
+}
+
+/* - - - - - - - - - - - -  */
+
